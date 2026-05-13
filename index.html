@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Професії майбутнього</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+header{
+    background:#222;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#444;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+section{
+    padding:30px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-radius:10px;
+}
+
+img{
+    width:100%;
+    max-width:500px;
+    border-radius:10px;
+}
+
+button{
+    background:#0077ff;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0055cc;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Професії майбутнього</h1>
+<p>Світ сучасних технологій та нових можливостей</p>
+</header>
+
+<nav>
+<a href="index.html">Головна</a>
+<a href="professions.html">Професії</a>
+<a href="contact.html">Контакти</a>
+</nav>
+
+<section>
+
+<div class="card">
+<h2>Хто такі професіонали майбутнього?</h2>
+
+<p>
+Сучасний світ швидко змінюється. 
+У майбутньому будуть популярними професії, пов’язані з:
+</p>
+
+<ul>
+<li>штучним інтелектом;</li>
+<li>робототехнікою;</li>
+<li>кібербезпекою;</li>
+<li>дизайном віртуальної реальності.</li>
+</ul>
+
+<img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+<div class="card">
+<h2>Інтерактивний елемент</h2>
+
+<p id="text">Натисни кнопку, щоб дізнатися цікавий факт.</p>
+
+<button onclick="changeText()">
+Показати факт
+</button>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Мій навчальний сайт</p>
+</footer>
+
+<script>
+function changeText(){
+document.getElementById("text").innerHTML =
+"До 2030 року більшість професій будуть пов’язані з цифровими технологіями!";
+}
+</script>
+
+</body>
+</html>
